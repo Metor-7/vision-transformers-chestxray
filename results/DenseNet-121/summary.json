@@ -1,0 +1,15 @@
+{
+  "model": "DenseNet-121",
+  "val_auc": 0.7900973413037663,
+  "auc": 0.7473297737793204,
+  "accuracy": 0.8358086084879333,
+  "precision": 0.191670401509303,
+  "recall": 0.4024524567073899,
+  "f1": 0.24428847477767218,
+  "method": "frozen backbone + MLP head",
+  "head": {
+    "hidden": 2048,
+    "dropout": 0.6,
+    "lr": 0.0003
+  }
+}

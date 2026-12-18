@@ -1,0 +1,14 @@
+{
+  "model": "Ensemble (fine-tuned)",
+  "val_auc": 0.8570946172128651,
+  "auc": 0.8191088127376555,
+  "accuracy": 0.867844864152881,
+  "precision": 0.3070972978972652,
+  "recall": 0.4605388968816966,
+  "f1": 0.3510002940877342,
+  "method": "probability average of fine-tuned models",
+  "members": [
+    "DenseNet-121 (fine-tuned)",
+    "MobileNetV2 (fine-tuned)"
+  ]
+}

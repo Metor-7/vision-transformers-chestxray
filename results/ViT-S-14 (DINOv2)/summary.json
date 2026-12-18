@@ -1,0 +1,15 @@
+{
+  "model": "ViT-S-14 (DINOv2)",
+  "val_auc": 0.7924041766145066,
+  "auc": 0.753405908074244,
+  "accuracy": 0.8334170517714822,
+  "precision": 0.20452858986373043,
+  "recall": 0.39942746116509875,
+  "f1": 0.25884071567445704,
+  "method": "frozen backbone + MLP head",
+  "head": {
+    "hidden": 1024,
+    "dropout": 0.6,
+    "lr": 0.0005
+  }
+}

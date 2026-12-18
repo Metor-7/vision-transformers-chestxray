@@ -1,0 +1,7 @@
+Model,Method,Val AUC,AUC,Accuracy,Precision,Recall,F1
+DenseNet-121 (fine-tuned),end-to-end fine-tuning (GPU),0.8593,0.8212,0.8734,0.3213,0.4623,0.3577
+Ensemble (fine-tuned),probability average of fine-tuned models,0.8571,0.8191,0.8678,0.3071,0.4605,0.3510
+MobileNetV2 (fine-tuned),end-to-end fine-tuning (GPU),0.8338,0.7955,0.8705,0.2809,0.4088,0.3180
+"ViT-B-14 (DINOv2, fine-tuned)",end-to-end fine-tuning (GPU),0.7992,0.7650,0.8133,0.2085,0.4546,0.2529
+"ViT-S-14 (DINOv2, fine-tuned)",end-to-end fine-tuning (GPU),0.7948,0.7633,0.8236,0.2071,0.4389,0.2585
+"Custom CNN (GPU, 224px)",end-to-end fine-tuning (GPU),0.8018,0.7596,0.8280,0.1909,0.4215,0.2480

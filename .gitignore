@@ -1,0 +1,15 @@
+# Environment and caches
+.venv/
+__pycache__/
+*.pyc
+logs/
+
+# NIH ChestX-ray14 data: download it from the NIH (see README), do not commit it
+AI/
+cache/
+colab/vision_transformers_colab/index.csv
+colab/vision_transformers_colab/BBox_List_2017.csv
+colab/*.zip
+
+# Trained model weights (too large for GitHub)
+*.pt

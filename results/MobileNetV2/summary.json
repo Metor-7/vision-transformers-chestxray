@@ -1,0 +1,15 @@
+{
+  "model": "MobileNetV2",
+  "val_auc": 0.7771982209459135,
+  "auc": 0.7355465997302976,
+  "accuracy": 0.8140473957984508,
+  "precision": 0.18684534840713588,
+  "recall": 0.40783233209904995,
+  "f1": 0.23433927853435876,
+  "method": "frozen backbone + MLP head",
+  "head": {
+    "hidden": 2048,
+    "dropout": 0.6,
+    "lr": 0.0003
+  }
+}
